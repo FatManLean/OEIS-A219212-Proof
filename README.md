@@ -2,7 +2,7 @@
 
 Research draft for FatManLean • 12 December 2026 • AI-assisted • unreviewed
 
-This repository contains this note and two Python scripts for checking the results.
+This repository contains this note, two Python scripts for checking the results, and the license files.
 
 ## Result
 
@@ -73,8 +73,12 @@ Run these commands in the repository directory with Python 3.10 or newer and ass
     python3 proof.py
     python3 independent.py
 
-Keep all three files together. The first script reads the two lists of numbers in this note, checks the initial counts and all 17 Newton coefficients, and compares the resulting polynomial with the power coefficients transcribed in the second script. The second script computes its counts independently.
+Keep the note and both scripts together. The first script reads the two lists of numbers in this note, checks the initial counts and all 17 Newton coefficients, and compares the resulting polynomial with the power coefficients transcribed in the second script. The second script computes its counts independently.
 
 For optional comparison download [Hardin's table](https://oeis.org/A219212/b219212.txt) beside the scripts as b219212.txt. Both scripts matched all 210 entries in the copy checked on 12 December 2026. Its SHA-256 was 3ba8f20e82f10599996c065119d3acdddcdeb012a9551c9d9fef7246f701031a.
 
 [GitHub issue 184173](https://github.com/lefttosolve2/open-math-agents/issues/184173) uses output-labeled sets of states for five related problems, including the two-column case. [PR 240827](https://github.com/lefttosolve2/open-math-agents/pull/240827) treats two columns by runs. The present calculation addresses three columns with all eight neighbors. The general degree argument is independent of the finite calculation. No priority or formal Lean verification is claimed.
+
+## License
+
+Code: [MIT](LICENSE-MIT). See [LICENSE](LICENSE) for scope. This note is not covered by that license.
