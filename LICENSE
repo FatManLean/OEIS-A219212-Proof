@@ -1,0 +1,19 @@
+Licensing for OEIS-A219212-Proof
+================================
+
+FatManLean grants the following licenses to the extent of the rights
+FatManLean holds in this distribution.
+
+Software
+--------
+Both Python source files (proof.py and independent.py) use the MIT License.
+The full terms are in LICENSE-MIT.
+
+No claim is made to exclusive rights in facts, mathematical results or
+public-domain material.
+
+Manuscripts and notes
+---------------------
+The note in README.md is
+outside these grants. No additional reuse license is granted here for
+those works. Third-party material remains subject to its own terms.
