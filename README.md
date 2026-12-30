@@ -81,4 +81,4 @@ For optional comparison download [Hardin's table](https://oeis.org/A219212/b2192
 
 ## License
 
-Code: [MIT](LICENSE-MIT). See [LICENSE](LICENSE) for scope. This note is not covered by that license.
+Papers, notes and data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), so anyone may share, adapt and build on them with credit. Code: [MIT](LICENSE-MIT). See [LICENSE](LICENSE) for the suggested attribution.

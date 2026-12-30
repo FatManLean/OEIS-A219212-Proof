@@ -4,16 +4,28 @@ Licensing for OEIS-A219212-Proof
 FatManLean grants the following licenses to the extent of the rights
 FatManLean holds in this distribution.
 
-Software
---------
+Papers, notes and data: CC BY 4.0
+---------------------------------
+Everything in this repository that is not software is licensed under
+Creative Commons Attribution 4.0 International (CC BY 4.0). That covers
+all manuscripts and their LaTeX sources, the Markdown texts, and all
+data, certificates and logs.
+https://creativecommons.org/licenses/by/4.0/
+Legal terms: https://creativecommons.org/licenses/by/4.0/legalcode.en
+
+You may copy, share, translate, adapt and build on these works for any
+purpose. Give credit, link to the license and say what you changed.
+
+Suggested attribution:
+FatManLean (2026), OEIS-A219212-Proof.
+https://github.com/FatManLean/OEIS-A219212-Proof
+CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+Software: MIT
+-------------
 Both Python source files (proof.py and independent.py) use the MIT License.
 The full terms are in LICENSE-MIT.
 
-No claim is made to exclusive rights in facts, mathematical results or
-public-domain material.
-
-Manuscripts and notes
----------------------
-The note in README.md is
-outside these grants. No additional reuse license is granted here for
-those works. Third-party material remains subject to its own terms.
+Third-party material remains subject to its own terms. No claim is made
+to exclusive rights in facts, mathematical results or public-domain
+material.
